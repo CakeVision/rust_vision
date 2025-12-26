@@ -1,0 +1,15 @@
+[package]
+name = "untitled"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.9"
+anyhow = "1.0.100"
+#palette = "0.7.6"
+opencv="0.98.0"
+ort = {version = "2.0.0-rc.10", features = ["ndarray"]}
+ndarray = "0.16.1"
+[[bin]]
+name="visplay"
+path="src/main.rs"
